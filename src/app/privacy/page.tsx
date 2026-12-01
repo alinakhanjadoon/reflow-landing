@@ -3,7 +3,7 @@ import { ShieldCheck, ArrowLeft, Lock } from 'lucide-react';
 
 export const metadata = {
   title: 'Privacy Policy',
-  description: 'ReFlow local-first architecture disclosures, Chrome CDP privacy invariants, and data security policies.',
+  description: 'Repetraflow local-first architecture disclosures, Chrome CDP privacy invariants, and data security policies.',
 };
 
 export default function PrivacyPolicyPage() {
@@ -17,7 +17,7 @@ export default function PrivacyPolicyPage() {
           className="inline-flex items-center gap-2 text-xs font-mono text-zinc-400 hover:text-white transition-colors mb-8 group"
         >
           <ArrowLeft className="w-3.5 h-3.5 transition-transform group-hover:-translate-x-1" />
-          <span>Return to ReFlow Home</span>
+          <span>Return to Repetraflow Home</span>
         </Link>
 
         <div className="border-b border-white/10 pb-8 mb-10">
@@ -45,7 +45,7 @@ export default function PrivacyPolicyPage() {
             </div>
             <div className="p-3 rounded-xl bg-zinc-950 border border-white/5">
               <span className="font-bold text-white block mb-1">No Cloud Keylogging</span>
-              ReFlow does not harvest passwords, keystrokes, or confidential form data to our servers.
+              Repetraflow does not harvest passwords, keystrokes, or confidential form data to our servers.
             </div>
             <div className="p-3 rounded-xl bg-zinc-950 border border-white/5">
               <span className="font-bold text-white block mb-1">Local Storage</span>
@@ -58,7 +58,7 @@ export default function PrivacyPolicyPage() {
           <section>
             <h3 className="text-base font-bold text-white mb-2">1. Information We Collect</h3>
             <p className="text-zinc-400">
-              When you use ReFlow, we collect minimal operational information required to authenticate your account and orchestrate workflow execution:
+              When you use Repetraflow, we collect minimal operational information required to authenticate your account and orchestrate workflow execution:
             </p>
             <ul className="list-disc pl-5 mt-2 space-y-1.5 text-zinc-400">
               <li><strong>Account Credentials:</strong> Email address and hashed authentication tokens managed via Supabase Auth.</li>
@@ -70,14 +70,14 @@ export default function PrivacyPolicyPage() {
           <section>
             <h3 className="text-base font-bold text-white mb-2">2. Local Runner &amp; Desktop Daemon</h3>
             <p className="text-zinc-400">
-              The ReFlow Desktop Runner connects to your local browser through standard Chrome DevTools Protocol (CDP). All confidential session cookies, two-factor authentication prompts, and DOM snapshots execute strictly inside your local runtime. We do not inspect, record, or transmit financial records, health data, or personal credentials entered during recorded workflows.
+              The Repetraflow Desktop Runner connects to your local browser through standard Chrome DevTools Protocol (CDP). All confidential session cookies, two-factor authentication prompts, and DOM snapshots execute strictly inside your local runtime. We do not inspect, record, or transmit financial records, health data, or personal credentials entered during recorded workflows.
             </p>
           </section>
 
           <section>
             <h3 className="text-base font-bold text-white mb-2">3. File Handling &amp; Artifact Deduplication</h3>
             <p className="text-zinc-400">
-              When a workflow exports CSV, PDF, or XLSX files, ReFlow computes a cryptographic SHA-256 hash locally to prevent duplicate downloads. Files remain stored inside your local downloads directory unless you explicitly pair an Amazon S3 or Google Cloud Storage bucket in your team console.
+              When a workflow exports CSV, PDF, or XLSX files, Repetraflow computes a cryptographic SHA-256 hash locally to prevent duplicate downloads. Files remain stored inside your local downloads directory unless you explicitly pair an Amazon S3 or Google Cloud Storage bucket in your team console.
             </p>
           </section>
 
@@ -91,7 +91,7 @@ export default function PrivacyPolicyPage() {
           <section>
             <h3 className="text-base font-bold text-white mb-2">5. Data Retention &amp; Deletion Rights</h3>
             <p className="text-zinc-400">
-              You retain full ownership of your workflow recipes. You may export or permanently delete your workflows, execution history, and runner tokens at any time through the ReFlow Web Console under Workspace Settings.
+              You retain full ownership of your workflow recipes. You may export or permanently delete your workflows, execution history, and runner tokens at any time through the Repetraflow Web Console under Workspace Settings.
             </p>
           </section>
 
@@ -99,8 +99,8 @@ export default function PrivacyPolicyPage() {
             <h3 className="text-base font-bold text-white mb-2">6. Contact Our Compliance Team</h3>
             <p className="text-zinc-400">
               For privacy inquiries, GDPR data requests, or compliance audits, contact our team at{' '}
-              <a href="mailto:privacy@reflow.app" className="text-white underline hover:text-cyan-400 transition-colors">
-                privacy@reflow.app
+              <a href="mailto:privacy@repetraflow.app" className="text-white underline hover:text-cyan-400 transition-colors">
+                privacy@repetraflow.app
               </a>.
             </p>
           </section>

@@ -91,7 +91,7 @@ function ProductWindow() {
           <span className="h-2 w-2 rounded-full bg-zinc-600" />
           <span className="h-2 w-2 rounded-full bg-zinc-600" />
         </div>
-        <span className="text-[10px] text-zinc-500">ReFlow / Workspace</span>
+        <span className="text-[10px] text-zinc-500">Repetraflow / Workspace</span>
         <span className="flex items-center gap-2 text-[10px] text-emerald-200">
           <span className="h-1.5 w-1.5 rounded-full bg-emerald-300" />
           Workspace
@@ -212,10 +212,10 @@ export default function RedesignedLandingPage() {
           <Link
             href="/"
             className="flex items-center gap-2.5 rounded-lg text-lg font-bold tracking-tight text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-emerald-200"
-            aria-label="ReFlow home"
+            aria-label="Repetraflow home"
           >
             <BrandMark />
-            ReFlow
+            Repetraflow
           </Link>
 
           <nav aria-label="Main navigation" className="hidden items-center gap-7 md:flex">
@@ -302,10 +302,10 @@ export default function RedesignedLandingPage() {
                   Automation for repetitive work
                 </div>
                 <h1 className="max-w-[650px] text-[clamp(2.75rem,6vw,4.65rem)] font-semibold leading-[1.04] tracking-[-0.055em] text-white">
-                  Teach ReFlow once. <span className="text-emerald-200">Let it handle the routine.</span>
+                  Teach Repetraflow once. <span className="text-emerald-200">Let it handle the routine.</span>
                 </h1>
                 <p className="mt-6 max-w-xl text-base leading-8 text-zinc-400 sm:text-lg">
-                  Some portals have no download button. ReFlow opens the page, reads the table or the cards, and hands
+                  Some portals have no download button. Repetraflow opens the page, reads the table or the cards, and hands
                   you a spreadsheet — the same way, every time the work comes back.
                 </p>
                 <div className="mt-8 flex flex-wrap gap-3">
@@ -341,7 +341,7 @@ export default function RedesignedLandingPage() {
           </div>
         </section>
 
-        <section aria-label="Who ReFlow is for" className="border-y border-white/[0.06] bg-[#080808]">
+        <section aria-label="Who Repetraflow is for" className="border-y border-white/[0.06] bg-[#080808]">
           <div className="mx-auto max-w-7xl px-5 py-10 sm:px-8 sm:py-12 lg:px-12">
             <p className="text-[11px] font-bold uppercase tracking-[0.17em] text-zinc-500">
               Built for the work nobody wants to repeat
@@ -362,7 +362,7 @@ export default function RedesignedLandingPage() {
               <div>
                 <p className="text-sm font-semibold text-zinc-100">Anyone on a portal with no download button</p>
                 <p className="mt-1.5 text-sm leading-6 text-zinc-400">
-                  ReFlow reads the table or the cards and builds the spreadsheet for you.
+                  Repetraflow reads the table or the cards and builds the spreadsheet for you.
                 </p>
               </div>
             </div>
@@ -459,7 +459,7 @@ export default function RedesignedLandingPage() {
                         </div>
                         <div className="p-5 sm:p-7">
                           <p className="text-[11px] font-bold uppercase tracking-[0.16em] text-emerald-200">
-                            ReFlow workflow
+                            Repetraflow workflow
                           </p>
                           <h3 className="mt-3 text-2xl font-semibold tracking-tight text-white sm:text-3xl">
                             {item.title}
@@ -576,7 +576,7 @@ export default function RedesignedLandingPage() {
                 Your workflows. A setup that fits your work.
               </h2>
               <p className="mt-5 max-w-xl text-sm leading-7 text-zinc-400 sm:text-base">
-                Manage workflows through the ReFlow workspace and use the desktop runner for browser automation on a
+                Manage workflows through the Repetraflow workspace and use the desktop runner for browser automation on a
                 compatible computer. Review your execution and data-handling requirements for your setup.
               </p>
               <ul className="mt-7 space-y-4 text-sm text-zinc-300">
@@ -601,7 +601,7 @@ export default function RedesignedLandingPage() {
                   <Monitor className="h-6 w-6" />
                 </span>
                 <div>
-                  <h3 className="font-semibold text-zinc-100">ReFlow desktop runner</h3>
+                  <h3 className="font-semibold text-zinc-100">Repetraflow desktop runner</h3>
                   <p className="mt-1 text-xs text-zinc-500">Choose the compatible installer for your system.</p>
                 </div>
               </div>
@@ -609,7 +609,7 @@ export default function RedesignedLandingPage() {
                 {APP_BASE_URL ? (
                   <a
                     href={`${APP_BASE_URL}/api/v1/runners/download?type=installer&os=windows`}
-                    download="ReFlow-Worker-Setup-1.0.0.exe"
+                    download="Repetraflow-Worker-Setup-1.0.0.exe"
                     className="group flex items-center gap-4 rounded-xl border border-white/[0.09] bg-[#080808] p-4 transition hover:border-emerald-200/30 hover:bg-white/[0.025]"
                   >
                     <span className="grid h-10 w-10 place-items-center rounded-lg bg-white/[0.04] text-zinc-200">
@@ -678,7 +678,7 @@ export default function RedesignedLandingPage() {
                 Give repetitive work a better way forward.
               </h2>
               <p className="mx-auto mt-5 max-w-xl text-sm leading-7 text-zinc-400 sm:text-base">
-                Choose a recurring task, map out the steps, and explore how ReFlow could fit into your process.
+                Choose a recurring task, map out the steps, and explore how Repetraflow could fit into your process.
               </p>
               <button
                 type="button"
@@ -696,7 +696,7 @@ export default function RedesignedLandingPage() {
         <div className="mx-auto flex max-w-7xl flex-col justify-between gap-7 px-5 py-8 sm:px-8 md:flex-row md:items-center lg:px-12">
           <div>
             <Link href="/" className="inline-flex items-center gap-2.5 text-base font-bold tracking-tight text-white">
-              <BrandMark /> ReFlow
+              <BrandMark /> Repetraflow
             </Link>
             <p className="mt-2 text-[11px] text-zinc-600">Browser workflows, made reusable.</p>
           </div>
@@ -720,7 +720,7 @@ export default function RedesignedLandingPage() {
         </div>
         <div className="border-t border-white/[0.06] py-4">
           <div className="mx-auto flex max-w-7xl flex-col gap-2 px-5 text-[10px] text-zinc-600 sm:px-8 md:flex-row md:justify-between lg:px-12">
-            <span>© {new Date().getFullYear()} ReFlow. All rights reserved.</span>
+            <span>© {new Date().getFullYear()} Repetraflow. All rights reserved.</span>
             <span>Designed for more deliberate workflows.</span>
           </div>
         </div>
@@ -755,10 +755,10 @@ export default function RedesignedLandingPage() {
                 </p>
                 <h3 className="text-lg font-bold text-white">
                   {modalContext.kind === 'download'
-                    ? 'ReFlow Desktop Runner (Windows)'
+                    ? 'Repetraflow Desktop Runner (Windows)'
                     : modalContext.mode === 'signin'
-                    ? 'Sign in to ReFlow'
-                    : 'Get started with ReFlow'}
+                    ? 'Sign in to Repetraflow'
+                    : 'Get started with Repetraflow'}
                 </h3>
               </div>
             </div>
@@ -775,8 +775,8 @@ export default function RedesignedLandingPage() {
 
             <p className="text-xs leading-6 text-zinc-400">
               {modalContext.kind === 'download'
-                ? 'This is the standalone ReFlow landing page showcase. The Windows desktop runner installer is distributed through the main ReFlow workspace control plane.'
-                : 'This is the standalone ReFlow landing page showcase. Workspace accounts, workflow editing, and live browser replay run inside the main ReFlow web control plane.'}
+                ? 'This is the standalone Repetraflow landing page showcase. The Windows desktop runner installer is distributed through the main Repetraflow workspace control plane.'
+                : 'This is the standalone Repetraflow landing page showcase. Workspace accounts, workflow editing, and live browser replay run inside the main Repetraflow web control plane.'}
             </p>
 
             <div className="mt-6 flex flex-wrap items-center justify-end gap-2">
@@ -800,7 +800,7 @@ export default function RedesignedLandingPage() {
                   rel="noreferrer noopener"
                   className="inline-flex items-center gap-1.5 rounded-lg bg-emerald-200 px-4 py-2 text-xs font-bold text-[#07120d] hover:bg-emerald-100"
                 >
-                  <span>{modalContext.kind === 'download' ? 'Download Installer' : 'Open ReFlow Workspace'}</span>
+                  <span>{modalContext.kind === 'download' ? 'Download Installer' : 'Open Repetraflow Workspace'}</span>
                   <ArrowUpRight className="h-3.5 w-3.5" />
                 </a>
               ) : (

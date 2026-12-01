@@ -14,15 +14,15 @@ interface PricingSectionProps {
 const FAQ_ITEMS = [
   {
     q: 'Do I need coding experience or browser extensions?',
-    a: 'No coding, and no browser extensions. ReFlow drives the copy of Chrome already on your PC through the Chrome DevTools Protocol, so there is nothing to install into your browser and no Selenium or Puppeteer scripts to maintain.',
+    a: 'No coding, and no browser extensions. Repetraflow drives the copy of Chrome already on your PC through the Chrome DevTools Protocol, so there is nothing to install into your browser and no Selenium or Puppeteer scripts to maintain.',
   },
   {
     q: 'Where are my files and passwords stored?',
-    a: 'Your portal logins and browser session stay on your own PC, in the ReFlow desktop app. Files it collects are written to a folder you choose, and a copy is uploaded to your ReFlow workspace so you can download them from any machine.',
+    a: 'Your portal logins and browser session stay on your own PC, in the Repetraflow desktop app. Files it collects are written to a folder you choose, and a copy is uploaded to your Repetraflow workspace so you can download them from any machine.',
   },
   {
     q: 'What happens if a website updates its layout or buttons?',
-    a: 'ReFlow records a ranked set of selectors plus a fingerprint of the element (tag, role, aria label, visible text). At replay it scores candidates against that fingerprint and accepts a match above a confidence threshold, so small markup changes usually still resolve. Large redesigns can still break a step — every recorded step stays editable on the canvas, so you fix the one that broke instead of re-recording the whole task.',
+    a: 'Repetraflow records a ranked set of selectors plus a fingerprint of the element (tag, role, aria label, visible text). At replay it scores candidates against that fingerprint and accepts a match above a confidence threshold, so small markup changes usually still resolve. Large redesigns can still break a step — every recorded step stays editable on the canvas, so you fix the one that broke instead of re-recording the whole task.',
   },
   {
     q: 'What counts as an automated step?',
@@ -34,7 +34,7 @@ const FAQ_ITEMS = [
   },
   {
     q: 'How does the Enterprise tier work?',
-    a: 'Enterprise is arranged directly with us: higher volume, help getting your first workflows set up, and a direct line to the team that builds ReFlow.',
+    a: 'Enterprise is arranged directly with us: higher volume, help getting your first workflows set up, and a direct line to the team that builds Repetraflow.',
   },
 ];
 
@@ -322,7 +322,7 @@ export default function PricingSection({ onSelectTier }: PricingSectionProps = {
 
             <div className="mt-8 pt-4">
               <a
-                href="mailto:enterprise@reflow.app?subject=ReFlow%20Enterprise%20Runner%20Inquiry"
+                href="mailto:enterprise@repetraflow.app?subject=Repetraflow%20Enterprise%20Runner%20Inquiry"
                 className="w-full py-3 px-4 rounded-full border border-white/20 bg-zinc-900/60 hover:bg-zinc-800 text-white font-bold text-xs flex items-center justify-center gap-2 transition-all cursor-pointer"
               >
                 <Mail className="w-3.5 h-3.5 text-zinc-400" />

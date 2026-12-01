@@ -3,11 +3,11 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: {
-    default: "ReFlow — Autonomous Browser Automation & RPA Platform",
-    template: "%s | ReFlow",
+    default: "Repetraflow — Autonomous Browser Automation & RPA Platform",
+    template: "%s | Repetraflow",
   },
   description:
-    "Record a repetitive browser task once in Chrome and replay it whenever the work comes back. ReFlow reads the table or cards on the page and produces a spreadsheet — and when a selector breaks, it falls back to a confidence-scored match against the recorded element.",
+    "Record a repetitive browser task once in Chrome and replay it whenever the work comes back. Repetraflow reads the table or cards on the page and produces a spreadsheet — and when a selector breaks, it falls back to a confidence-scored match against the recorded element.",
   keywords: [
     "browser automation",
     "RPA",
@@ -18,22 +18,22 @@ export const metadata: Metadata = {
     "local automation runner",
     "no-code browser RPA",
   ],
-  authors: [{ name: "ReFlow Engineering" }],
-  creator: "ReFlow",
+  authors: [{ name: "Repetraflow Engineering" }],
+  creator: "Repetraflow",
   openGraph: {
     type: "website",
     locale: "en_US",
-    title: "ReFlow — Autonomous Browser Automation & RPA Platform",
+    title: "Repetraflow — Autonomous Browser Automation & RPA Platform",
     description:
-      "Record once in Chrome, replay whenever. ReFlow turns portals without a download button into a spreadsheet you can actually use.",
-    siteName: "ReFlow",
+      "Record once in Chrome, replay whenever. Repetraflow turns portals without a download button into a spreadsheet you can actually use.",
+    siteName: "Repetraflow",
   },
   twitter: {
     card: "summary_large_image",
-    title: "ReFlow — Autonomous Browser Automation & RPA Platform",
+    title: "Repetraflow — Autonomous Browser Automation & RPA Platform",
     description:
-      "Record once in Chrome, replay whenever. ReFlow turns portals without a download button into a spreadsheet you can actually use.",
-    creator: "@reflow_app",
+      "Record once in Chrome, replay whenever. Repetraflow turns portals without a download button into a spreadsheet you can actually use.",
+    creator: "@repetraflow_app",
   },
 };
 

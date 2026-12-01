@@ -3,7 +3,7 @@ import { ArrowLeft, FileText, CheckCircle2 } from 'lucide-react';
 
 export const metadata = {
   title: 'Terms of Service',
-  description: 'ReFlow Terms of Service, licensing conditions, acceptable use policies, and subscription terms.',
+  description: 'Repetraflow Terms of Service, licensing conditions, acceptable use policies, and subscription terms.',
 };
 
 export default function TermsOfServicePage() {
@@ -17,7 +17,7 @@ export default function TermsOfServicePage() {
           className="inline-flex items-center gap-2 text-xs font-mono text-zinc-400 hover:text-white transition-colors mb-8 group"
         >
           <ArrowLeft className="w-3.5 h-3.5 transition-transform group-hover:-translate-x-1" />
-          <span>Return to ReFlow Home</span>
+          <span>Return to Repetraflow Home</span>
         </Link>
 
         <div className="border-b border-white/10 pb-8 mb-10">
@@ -52,27 +52,27 @@ export default function TermsOfServicePage() {
           <section>
             <h3 className="text-base font-bold text-white mb-2">1. Acceptance of Terms</h3>
             <p className="text-zinc-400">
-              By accessing the ReFlow website, creating an account, or downloading the ReFlow Desktop Runner, you agree to be bound by these Terms of Service and all applicable laws and regulations. If you do not agree with any of these terms, you are prohibited from using the service.
+              By accessing the Repetraflow website, creating an account, or downloading the Repetraflow Desktop Runner, you agree to be bound by these Terms of Service and all applicable laws and regulations. If you do not agree with any of these terms, you are prohibited from using the service.
             </p>
           </section>
 
           <section>
             <h3 className="text-base font-bold text-white mb-2">2. License &amp; Software Use</h3>
             <p className="text-zinc-400">
-              Subject to your compliance with these Terms, ReFlow grants you a limited, non-exclusive, non-transferable, revocable license to install and use the ReFlow web console and desktop runner daemon for your internal business or personal automation purposes.
+              Subject to your compliance with these Terms, Repetraflow grants you a limited, non-exclusive, non-transferable, revocable license to install and use the Repetraflow web console and desktop runner daemon for your internal business or personal automation purposes.
             </p>
           </section>
 
           <section>
             <h3 className="text-base font-bold text-white mb-2">3. Acceptable Use Policy</h3>
             <p className="text-zinc-400">
-              You agree not to use ReFlow to:
+              You agree not to use Repetraflow to:
             </p>
             <ul className="list-disc pl-5 mt-2 space-y-1.5 text-zinc-400">
               <li>Engage in denial-of-service attacks, automated credential stuffing, or unauthorized penetration testing.</li>
               <li>Circumvent security controls, CAPTCHAs, or authentication barriers of web portals without proper authorization.</li>
               <li>Violate the intellectual property, privacy, or contractual rights of any third party.</li>
-              <li>Reverse engineer or decompile the core ReFlow execution engine binaries, except as permitted by applicable law.</li>
+              <li>Reverse engineer or decompile the core Repetraflow execution engine binaries, except as permitted by applicable law.</li>
             </ul>
           </section>
 
@@ -86,14 +86,14 @@ export default function TermsOfServicePage() {
           <section>
             <h3 className="text-base font-bold text-white mb-2">5. Disclaimer of Warranties</h3>
             <p className="text-zinc-400">
-              ReFlow is provided on an &ldquo;as is&rdquo; and &ldquo;as available&rdquo; basis. Replay resolves each recorded step against a stored element fingerprint with a confidence threshold, which absorbs minor markup changes but cannot adapt to a full redesign, a changed authentication flow, or anti-bot countermeasures. We therefore cannot guarantee uninterrupted or error-free execution on third-party web portals.
+              Repetraflow is provided on an &ldquo;as is&rdquo; and &ldquo;as available&rdquo; basis. Replay resolves each recorded step against a stored element fingerprint with a confidence threshold, which absorbs minor markup changes but cannot adapt to a full redesign, a changed authentication flow, or anti-bot countermeasures. We therefore cannot guarantee uninterrupted or error-free execution on third-party web portals.
             </p>
           </section>
 
           <section>
             <h3 className="text-base font-bold text-white mb-2">6. Limitation of Liability</h3>
             <p className="text-zinc-400">
-              In no event shall ReFlow or its suppliers be liable for any indirect, incidental, consequential, or punitive damages resulting from your use of or inability to use the service, including data loss or business interruption.
+              In no event shall Repetraflow or its suppliers be liable for any indirect, incidental, consequential, or punitive damages resulting from your use of or inability to use the service, including data loss or business interruption.
             </p>
           </section>
 
@@ -101,8 +101,8 @@ export default function TermsOfServicePage() {
             <h3 className="text-base font-bold text-white mb-2">7. Legal Inquiries</h3>
             <p className="text-zinc-400">
               For legal notices, contract questions, or custom enterprise terms, contact{' '}
-              <a href="mailto:legal@reflow.app" className="text-white underline hover:text-cyan-400 transition-colors">
-                legal@reflow.app
+              <a href="mailto:legal@repetraflow.app" className="text-white underline hover:text-cyan-400 transition-colors">
+                legal@repetraflow.app
               </a>.
             </p>
           </section>
